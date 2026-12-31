@@ -1,0 +1,275 @@
+/* The v2 navigation bar and footer, for the time being. Replace this file, components/nav.html, components/footer.html and
+   js/nav.js together when the new navigation is ready.
+   Copied from css/site.css in the trial-design-system folder. */
+
+/* --bar-height: height of the bar that stays at the top while scrolling (0 when it does not stay).
+   The showcase and its scrolling read this value, so set it again for the new navigation */
+:root {
+  --header-height: 99px;
+  --bar-height: 99px;
+}
+@media (max-width: 767px) {
+  :root {
+    --header-height: 64px;
+    --bar-height: 0px;
+  }
+}
+/* keeps the space free until the navigation is loaded, so the page does not jump */
+[data-header] {
+  height: var(--header-height);
+}
+
+.site-nav,
+.site-nav *,
+.footer,
+.footer * {
+  box-sizing: border-box;
+}
+.site-nav,
+.footer {
+  font-weight: 400;
+}
+.site-nav .h3,
+.site-nav .h4 {
+  line-height: 1.2;
+}
+.site-nav a,
+.site-nav img,
+.footer img {
+  vertical-align: middle;
+}
+.nav-logos img {
+  height: auto;
+}
+.nav-bar.eyebrow {
+  line-height: 1;
+  letter-spacing: 0.025em;
+}
+/* ---- header ---- */
+.nav-logos {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.75rem 4%;
+  background: var(--lime--025);
+}
+.nav-logos-group {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+.nav-bar {
+  background: var(--blue--800);
+  padding-inline: 4%;
+}
+.nav-bar ul {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.nav-bar li + li::before {
+  content: "";
+  display: inline-block;
+  width: 0.1rem;
+  height: 1rem;
+  margin-right: 1.5rem;
+  vertical-align: middle;
+  background: var(--neutral--white);
+}
+.nav-bar a {
+  display: inline-block;
+  padding-block: 0.6rem;
+  color: var(--neutral--white);
+  transition-property: color;
+}
+.nav-bar a:hover {
+  color: var(--lime--300);
+}
+.nav-mobile {
+  display: none;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem 2% 0.5rem 4%;
+}
+.nav-mobile img {
+  height: 2.65rem;
+  width: auto;
+}
+.nav-icon-button {
+  width: 3rem;
+  height: 3rem;
+  border: 0;
+  background: none;
+  cursor: pointer;
+  color: var(--blue--900);
+}
+.nav-dialog {
+  width: 100svw;
+  height: 100svh;
+  max-width: none;
+  max-height: none;
+  border: 0;
+  padding: 4%;
+  background: var(--blue--900);
+  color: var(--neutral--white);
+}
+.nav-dialog[open] {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.nav-dialog a {
+  color: var(--lime--500);
+}
+.nav-dialog a:hover {
+  color: var(--lime--200);
+}
+.nav-dialog-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+.nav-dialog .nav-icon-button {
+  color: var(--lime--025);
+}
+.nav-dialog img {
+  height: 2.65rem;
+  width: auto;
+}
+body:has(.nav-dialog[open]) {
+  overflow: hidden;
+}
+@media (max-width: 767px) {
+  .nav-logos,
+  .nav-bar {
+    display: none;
+  }
+  .nav-mobile {
+    display: flex;
+  }
+}
+.site-nav.is-stuck {
+  position: fixed;
+  inset: 0 0 auto;
+  z-index: 1008;
+  background: var(--lime--025);
+  transform: translateY(-100%);
+  transition: transform 0.3s ease-in-out;
+  box-shadow: 0 0 1.25rem rgba(30, 34, 40, 0.06);
+}
+.site-nav.is-stuck.is-visible {
+  transform: none;
+}
+@media (prefers-reduced-motion: reduce) {
+  .site-nav.is-stuck {
+    transition: none;
+  }
+}
+
+/* ---- footer ---- */
+.footer {
+  background: var(--blue--200) url("../images/Footer.svg") 100% / auto 470px repeat;
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 4rem;
+}
+.footer-brand-col {
+  flex: 0 1 18rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.footer-brand,
+.footer-brand:hover {
+  color: var(--blue--800);
+}
+.footer-divider {
+  height: 2px;
+  background: var(--blue--600);
+}
+.footer-social {
+  display: flex;
+  gap: 0.5rem;
+}
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+  gap: 2rem;
+  flex: 1 1 100%;
+  max-width: 920px;
+  padding-block: 1rem;
+}
+.footer-columns > div {
+  flex: 1 1 0;
+  min-width: 10rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+/* :where(): see breadcrumb */
+:where(.footer-columns) a {
+  color: var(--blue--900);
+}
+a:where(.footer-columns .h6) {
+  color: var(--blue--800);
+}
+.footer-columns ul {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  margin-top: -0.35rem;
+}
+.footer-columns ul.footer-bullets {
+  list-style: disc;
+  padding-left: 1.25rem;
+}
+@media (max-width: 991px) {
+  .footer-inner {
+    flex-direction: column;
+    gap: 2rem;
+  }
+  .footer-columns {
+    width: 100%;
+    padding-top: 0;
+  }
+}
+@media (max-width: 767px) {
+  .footer-columns {
+    flex-direction: column;
+    gap: 2.5rem;
+  }
+}
+/* settings used by the two HTML files, from design-system.css */
+.nav-dialog ul {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-top: 1rem;
+}
+.footer .section-padding {
+  padding: 2em 4%;
+}
+.footer p {
+  margin-bottom: 0.25em;
+}
+.footer [u-mt="xs"] {
+  margin-top: 0.5rem;
+}
+.footer .h6 {
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+@media (max-width: 767px) {
+  .footer .section-padding {
+    padding-block: 1.5em;
+  }
+}

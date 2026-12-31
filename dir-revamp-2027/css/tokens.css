@@ -1,0 +1,128 @@
+/* DIR 2027 Design System — generated from tokens.json */
+:root {
+  /* color */
+  --primary--text: var(--blue--900);
+  --primary--background: var(--neutral--white);
+  --page-background: var(--lime--025);
+  --surface-tint: var(--blue--200);
+  --surface-glass: rgba(255, 255, 253, 0.05);
+  --primary--border: var(--neutral--400);
+  --border-strong: var(--neutral--500);
+  --primary--accent-dark: var(--blue--800);
+  --primary--accent: var(--blue--700);
+  --link-hover: var(--blue--600);
+  --link-hover-line: var(--blue--500);
+  --text-muted: var(--neutral--700);
+  --highlight: var(--lime--400);
+  --color-danger: var(--warning--red--700);
+  --blue--900: #224763;
+  --blue--800: #0d5596;
+  --blue--700: #0670ba;
+  --blue--600: #278fd8;
+  --blue--500: #5ab1ed;
+  --blue--400: #98d3fc;
+  --blue--300: #ceeafd;
+  --blue--200: #f0f9ff;
+  --lime--500: #daeb14;
+  --lime--400: #e7f542;
+  --lime--300: #f3fc88;
+  --lime--200: #faffc2;
+  --lime--100: #fdffe5;
+  --lime--025: #fffffd;
+  --green--800: #446600;
+  --green--700: #588302;
+  --green--600: #70a700;
+  --green--400: #c7ef77;
+  --green--300: #d7f994;
+  --green--200: #eaffc2;
+  --green--100: #f6ffe5;
+  --green--050: #fbfff3;
+  --neutral--900: #2e3438;
+  --neutral--700: #626f78;
+  --neutral--600: #94a3b1;
+  --neutral--500: #c3d0db;
+  --neutral--400: #d9e6f2;
+  --neutral--300: #ecf3f9;
+  --neutral--200: #f5f8fb;
+  --neutral--white: #ffffff;
+  --label--teal--700: #007a73;
+  --label--purple--700: #62417c;
+  --warning--red--700: #bf0000;
+  /* spacing */
+  --space-2xs: 0.25rem;
+  --space-xs: 0.5rem;
+  --space-sm: 0.75rem;
+  --space-base: 1rem;
+  --space-md: 1.5rem;
+  --space-lg: 2.5rem;
+  --space-xl: 4rem;
+  --space-2xl: 6rem;
+  --space-3xl: 8rem;
+  /* radius */
+  --radius-sm: 0.4rem;
+  --radius-md: 0.5rem;
+  --radius-pill: 100em;
+  /* shadow */
+  --shadow-card: 2px 2px 8px rgba(34, 71, 99, 0.2);
+  --shadow-hover: 4px 10px 12px rgba(34, 71, 99, 0.15);
+  /* width */
+  --width-page: 140em;
+  --width-content: 1600px;
+  --width-text: 65ch;
+  /* font */
+  --font-primary: Catamaran, "Noto Sans TC", sans-serif;
+}
+.h1 {
+  font-family: var(--font-primary);
+  font-size: 3rem;
+  line-height: 1.15;
+  font-weight: 800;
+}
+.h2 {
+  font-family: var(--font-primary);
+  font-size: 2.125rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.h3 {
+  font-family: var(--font-primary);
+  font-size: 1.728rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.h4 {
+  font-family: var(--font-primary);
+  font-size: 1.44rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.h5 {
+  font-family: var(--font-primary);
+  font-size: 1.2rem;
+  line-height: 1.25;
+  font-weight: 700;
+}
+.body {
+  font-family: var(--font-primary);
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  font-weight: 400;
+}
+.paragraph-md {
+  font-family: var(--font-primary);
+  font-size: 1.0625rem;
+  line-height: 1.45;
+  font-weight: 400;
+}
+.paragraph-sm {
+  font-family: var(--font-primary);
+  font-size: 1rem;
+  line-height: 1.45;
+  font-weight: 400;
+}
+.eyebrow {
+  font-family: var(--font-primary);
+  font-size: 0.875rem;
+  line-height: 1.3;
+  font-weight: 600;
+}

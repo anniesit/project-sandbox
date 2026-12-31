@@ -1,0 +1,79 @@
+/* Where each project sits in the showcase. Made by tools/showcase_layout.py: do not edit by hand.
+ *
+ * [x, y] is the distance in pixels from the middle of the showcase, on a 1440 x 900 window ("wide") or on a phone.
+ * slots   one place for each project, with its size. "large 1" to "small 3" are the seven highlight places of highlights.csv.
+ *         A project that is not listed here is new: showcase.js puts it in the nearest free gap.
+ * groups  where each group title sits, in the order the arrows step through them.
+ * first   the project in the middle when the showcase opens on a phone. */
+window.SHOWCASE_LAYOUT = {
+  first: "digital.lib.hkbu.edu.hk/dannyyung",
+  groups: {
+    wide: {
+      series: {"History in Data": [342, 355], "Stage & Screen": [227, -168], "Score & Sound": [727, -46], "Cultural Heritage": [1293, 167], "HKBU Corpora": [-723, -87], "Calligraphy Series": [-810, 453], "Energy Atlas": [-257, 182]},
+      type: {"Image / Video Curation": [678, 176], "GIS / Mapping": [-264, 295], "Timeline": [-366, -113], "Interview": [61, 66], "Data Visualisation": [317, 661], "3D Object": [644, -70], "Full-text": [94, -268], "Corpus": [-278, 452], "Bibliography": [-816, -477], "Crowdsourcing": [318, 282]},
+      subject: {"History": [-223, -286], "Film & Documentary": [-158, 54], "Arts & Craft": [-429, -733], "Journalism & Communication": [312, -168], "Language & Literature": [-285, 389], "Music": [657, 78], "Geography & Environment": [-856, -11], "Politics": [293, 371], "Religion": [-693, 453], "Sociology": [-957, -359]}
+    },
+    phone: {
+      series: {"History in Data": [-263, -158], "Stage & Screen": [723, 88], "Score & Sound": [-747, -88], "Cultural Heritage": [242, 158], "HKBU Corpora": [262, -88], "Calligraphy Series": [-239, 158], "Energy Atlas": [-696, 158]},
+      type: {"Image / Video Curation": [-167, 158], "GIS / Mapping": [647, 155], "Timeline": [273, 89], "Interview": [-298, 110], "Data Visualisation": [-207, -91], "3D Object": [109, -95], "Full-text": [-890, -100], "Corpus": [-734, 158], "Bibliography": [-416, -158], "Crowdsourcing": [441, 32]},
+      subject: {"History": [-763, -88], "Film & Documentary": [103, -158], "Arts & Craft": [-42, -103], "Journalism & Communication": [-406, 104], "Language & Literature": [903, 47], "Music": [142, 88], "Geography & Environment": [-75, 96], "Politics": [491, 148], "Religion": [-215, -96], "Sociology": [569, -158]}
+    }
+  },
+  slots: [
+    {"project": "digital.lib.hkbu.edu.hk/hktourismhist", "place": "small 1", "size": "small-highlight", "order": 4, "wide": {"series": [678, -233], "type": [678, -233], "subject": [678, -233]}, "phone": {"series": [-43, 11], "type": [490, -95], "subject": [-720, -7]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/shekpik", "size": "medium", "order": 5, "wide": {"series": [136, 426], "type": [736, 25], "subject": [-281, -642]}, "phone": {"series": [-4, -91], "type": [64, -42], "subject": [-697, -147]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/catholic-churches", "size": "medium", "order": 10, "wide": {"series": [536, 717], "type": [422, 191], "subject": [-399, 204]}, "phone": {"series": [-414, -147], "type": [233, 32], "subject": [-256, -147]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/3d-paintings", "size": "medium", "order": 11, "wide": {"series": [8, 426], "type": [864, -37], "subject": [-281, -514]}, "phone": {"series": [-115, -147], "type": [-43, -147], "subject": [-597, -64]}},
+    {"project": "digital.lib.hkbu.edu.hk/japanese_occupation_of_hongkong", "size": "medium", "order": 13, "wide": {"series": [405, 736], "type": [-779, 85], "subject": [73, -516]}, "phone": {"series": [-215, -30], "type": [440, 123], "subject": [-830, -147]}},
+    {"project": "digital.lib.hkbu.edu.hk/1941hkbattle", "size": "medium", "order": 28, "wide": {"series": [277, 682], "type": [-386, 204], "subject": [-3, -305]}, "phone": {"series": [-410, -77], "type": [580, 96], "subject": [-899, 40]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/baag.php", "size": "medium", "order": 30, "wide": {"series": [280, 540], "type": [-647, 490], "subject": [12, -644]}, "phone": {"series": [-348, 26], "type": [650, 60], "subject": [-597, 15]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/jpgunner", "size": "medium", "order": 24, "wide": {"series": [581, 491], "type": [-651, 85], "subject": [-409, -514]}, "phone": {"series": [-200, -100], "type": [510, 147], "subject": [-896, -102]}},
+    {"project": "digital.lib.hkbu.edu.hk/ottomantours", "size": "medium", "order": 15, "wide": {"series": [452, 487], "type": [-519, 490], "subject": [-153, -529]}, "phone": {"series": [-484, -147], "type": [720, 52], "subject": [-564, -135]}},
+    {"project": "digital.lib.hkbu.edu.hk/sunyatsen/statue", "size": "medium", "order": 17, "wide": {"series": [24, 554], "type": [608, 21], "subject": [-153, -401]}, "phone": {"series": [-340, -100], "type": [27, -147], "subject": [-913, -32]}},
+    {"project": "digital.lib.hkbu.edu.hk/sunyatsen/firstdaycover", "size": "medium", "order": 20, "wide": {"series": [408, 612], "type": [806, 314], "subject": [-244, -770]}, "phone": {"series": [-281, -30], "type": [-51, 110], "subject": [-843, -30]}},
+    {"project": "digital.lib.hkbu.edu.hk/sunyatsen/pictorial", "size": "medium", "order": 25, "wide": {"series": [152, 554], "type": [864, 88], "subject": [201, -516]}, "phone": {"series": [-194, 40], "type": [-18, 42], "subject": [-631, -147]}},
+    {"project": "digital.lib.hkbu.edu.hk/sunyatsen/parks", "size": "small", "order": 47, "wide": {"series": [565, 604], "type": [-406, 461], "subject": [-412, -81]}, "phone": {"series": [-52, -154], "type": [503, 84], "subject": [-1022, -82]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/3d-artifacts/html", "size": "medium", "order": 26, "wide": {"series": [149, 682], "type": [868, -169], "subject": [125, -388]}, "phone": {"series": [-74, -80], "type": [192, -37], "subject": [-963, -102]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/tribute.php", "size": "small", "order": 53, "wide": {"series": [183, 150], "type": [524, 440], "subject": [-40, -469]}, "phone": {"series": [-137, -84], "type": [-327, -40], "subject": [-836, 33]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/firedragondance", "size": "medium", "order": 22, "wide": {"series": [1252, -17], "type": [250, 374], "subject": [-116, -657]}, "phone": {"series": [4, 147], "type": [122, 24], "subject": [-498, -134]}},
+    {"project": "digital.lib.hkbu.edu.hk/hkcraft/piusik", "size": "small", "order": 35, "wide": {"series": [1088, 164], "type": [-323, 55], "subject": [-604, -853]}, "phone": {"series": [69, 84], "type": [-648, 0], "subject": [148, -10]}},
+    {"project": "digital.lib.hkbu.edu.hk/history/sekpun", "size": "medium", "order": 14, "wide": {"series": [1124, 51], "type": [378, 374], "subject": [-409, -642]}, "phone": {"series": [83, 147], "type": [52, 79], "subject": [-764, -147]}},
+    {"project": "digital.lib.hkbu.edu.hk/hkbutimescape", "place": "large 1", "size": "large-highlight", "order": 6, "wide": {"series": [-632, 270], "type": [-632, 270], "subject": [-632, 270]}, "phone": {"series": [-533, -3], "type": [314, -108], "subject": [-378, -124]}},
+    {"project": "digital.lib.hkbu.edu.hk/christianhistory", "size": "small", "order": 36, "wide": {"series": [227, 28], "type": [-225, -21], "subject": [-764, 65]}, "phone": {"series": [-347, -37], "type": [-170, 108], "subject": [-529, 8]}},
+    {"project": "digital.lib.hkbu.edu.hk/eco-religion", "size": "small", "order": 50, "wide": {"series": [800, 30], "type": [181, 175], "subject": [-788, 261]}, "phone": {"series": [668, -125], "type": [-452, 75], "subject": [-338, 56]}},
+    {"project": "digital.lib.hkbu.edu.hk/corpus", "size": "small", "order": 48, "wide": {"series": [-582, 45], "type": [-124, 470], "subject": [204, 448]}, "phone": {"series": [170, 19], "type": [-592, 0], "subject": [664, 117]}},
+    {"project": "digital.lib.hkbu.edu.hk/cepic", "size": "small", "order": 39, "wide": {"series": [-931, -62], "type": [-131, 372], "subject": [76, 357]}, "phone": {"series": [170, -37], "type": [-768, -42], "subject": [662, 61]}},
+    {"project": "digital.lib.hkbu.edu.hk/cetilc", "place": "small 2", "size": "small-highlight", "order": 1, "wide": {"series": [-461, 5], "type": [-461, 5], "subject": [-461, 5]}, "phone": {"series": [286, -7], "type": [-582, 78], "subject": [903, -80]}},
+    {"project": "digital.lib.hkbu.edu.hk/translate", "size": "small", "order": 49, "wide": {"series": [862, 139], "type": [108, 357], "subject": [-92, 539]}, "phone": {"series": [822, 28], "type": [377, 90], "subject": [787, -4]}},
+    {"project": "digital.lib.hkbu.edu.hk/empson", "size": "medium", "order": 34, "wide": {"series": [949, -439], "type": [-948, -569], "subject": [-205, 563]}, "phone": {"series": [405, -71], "type": [-285, -147], "subject": [724, 43]}},
+    {"project": "digital.lib.hkbu.edu.hk/hkkh", "size": "medium", "order": 29, "wide": {"series": [-1098, -108], "type": [-921, -312], "subject": [-37, 426]}, "phone": {"series": [401, -141], "type": [-529, -15], "subject": [794, 106]}},
+    {"project": "digital.lib.hkbu.edu.hk/calligraphy/daniellauchakkwong", "size": "medium", "order": 18, "wide": {"series": [-642, 545], "type": [934, 314], "subject": [-537, -514]}, "phone": {"series": [-264, 72], "type": [75, 147], "subject": [88, 26]}},
+    {"project": "digital.lib.hkbu.edu.hk/yunshan", "size": "small", "order": 38, "wide": {"series": [-952, 530], "type": [1017, 172], "subject": [-722, -611]}, "phone": {"series": [-327, 107], "type": [170, 86], "subject": [-55, -154]}},
+    {"project": "digital.lib.hkbu.edu.hk/mortise_tenon", "size": "medium", "order": 16, "wide": {"series": [-271, 91], "type": [992, -41], "subject": [-609, -642]}, "phone": {"series": [815, -35], "type": [-6, -78], "subject": [37, -44]}},
+    {"project": "digital.lib.hkbu.edu.hk/bookplate", "size": "small", "order": 40, "wide": {"series": [-833, -11], "type": [750, 432], "subject": [-644, -755]}, "phone": {"series": [-648, -37], "type": [115, 86], "subject": [-193, -154]}},
+    {"project": "digital.lib.hkbu.edu.hk/chinesemusic", "size": "medium", "order": 23, "wide": {"series": [996, -72], "type": [294, 191], "subject": [858, 65]}, "phone": {"series": [-610, -104], "type": [-145, -147], "subject": [166, 147]}},
+    {"project": "digital.lib.hkbu.edu.hk/sfho", "place": "large 2", "size": "large-highlight", "order": 3, "wide": {"series": [383, -29], "type": [383, -29], "subject": [383, -29]}, "phone": {"series": [-762, -7], "type": [-141, -22], "subject": [330, 78]}},
+    {"project": "digital.lib.hkbu.edu.hk/otcl", "size": "small", "order": 43, "wide": {"series": [898, 41], "type": [977, 74], "subject": [811, -48]}, "phone": {"series": [-648, 19], "type": [12, 147], "subject": [74, 150]}},
+    {"project": "digital.lib.hkbu.edu.hk/qinghymns", "size": "medium", "order": 19, "wide": {"series": [868, -178], "type": [637, 491], "subject": [804, 219]}, "phone": {"series": [-680, -147], "type": [-264, 39], "subject": [107, -73]}},
+    {"project": "digital.lib.hkbu.edu.hk/film-tv", "place": "large 3", "size": "large-highlight", "order": 32, "wide": {"series": [-69, -129], "type": [-69, -129], "subject": [-69, -129]}, "phone": {"series": [696, -39], "type": [-652, -124], "subject": [-139, -22]}},
+    {"project": "digital.lib.hkbu.edu.hk/culture-map", "place": "small 3", "size": "small-highlight", "order": 9, "wide": {"series": [614, 292], "type": [614, 292], "subject": [614, 292]}, "phone": {"series": [520, 78], "type": [843, 22], "subject": [331, -83]}},
+    {"project": "digital.lib.hkbu.edu.hk/dannyyung", "place": "large 4", "size": "large-highlight", "order": 2, "wide": {"series": [25, 206], "type": [25, 206], "subject": [25, 206]}, "phone": {"series": [524, -83], "type": [-764, 37], "subject": [576, -77]}},
+    {"project": "digital.lib.hkbu.edu.hk/newsclipping", "size": "small", "order": 52, "wide": {"series": [129, 52], "type": [216, -443], "subject": [-131, 178]}, "phone": {"series": [713, 154], "type": [-768, -154], "subject": [-26, 17]}},
+    {"project": "digital.lib.hkbu.edu.hk/mok", "size": "medium", "order": 31, "wide": {"series": [42, -305], "type": [-150, -305], "subject": [91, 470]}, "phone": {"series": [650, 147], "type": [-264, -31], "subject": [601, 110]}},
+    {"project": "digital.lib.hkbu.edu.hk/documentary-film", "size": "small", "order": 51, "wide": {"series": [88, -46], "type": [208, -345], "subject": [181, 146]}, "phone": {"series": [724, -125], "type": [-838, -48], "subject": [447, -64]}},
+    {"project": "digital.lib.hkbu.edu.hk/cyborg", "size": "medium", "order": 21, "wide": {"series": [170, -362], "type": [411, 502], "subject": [156, -260]}, "phone": {"series": [776, 147], "type": [-389, 39], "subject": [-259, -37]}},
+    {"project": "hkbutube.lib.hkbu.edu.hk", "size": "small", "order": 55, "wide": {"series": [-340, -23], "type": [1115, 166], "subject": [90, -79]}, "phone": {"series": [-156, -28], "type": [45, 19], "subject": [-343, 4]}},
+    {"project": "heritage.lib.hkbu.edu.hk", "size": "small", "order": 54, "wide": {"series": [-261, -137], "type": [919, 201], "subject": [55, 22]}, "phone": {"series": [-416, 63], "type": [-13, -18], "subject": [447, -8]}},
+    {"project": "digital.lib.hkbu.edu.hk/comm2gether", "size": "small", "order": 41, "wide": {"series": [-1211, -93], "type": [-187, 77], "subject": [582, -103]}, "phone": {"series": [173, 75], "type": [-114, 108], "subject": [-456, 154]}},
+    {"project": "digital.lib.hkbu.edu.hk/fbnews", "size": "medium", "order": 27, "wide": {"series": [-405, 274], "type": [74, 698], "subject": [868, -161]}, "phone": {"series": [815, -132], "type": [-215, -147], "subject": [-615, 132]}},
+    {"project": "digital.lib.hkbu.edu.hk/jrp", "size": "small", "order": 45, "wide": {"series": [1038, -217], "type": [298, 487], "subject": [539, -5]}, "phone": {"series": [121, 75], "type": [-326, 32], "subject": [-512, 154]}},
+    {"project": "digital.lib.hkbu.edu.hk/materialism", "size": "small", "order": 44, "wide": {"series": [-158, 31], "type": [200, 487], "subject": [-261, -210]}, "phone": {"series": [-547, -89], "type": [-383, -51], "subject": [27, 19]}},
+    {"project": "digital.lib.hkbu.edu.hk/helper-at-home", "size": "medium", "order": 12, "wide": {"series": [975, 154], "type": [158, -25], "subject": [-1049, -171]}, "phone": {"series": [331, -147], "type": [-775, -98], "subject": [453, -133]}},
+    {"project": "digital.lib.hkbu.edu.hk/menstudies", "size": "medium", "order": 33, "wide": {"series": [415, 191], "type": [-200, 190], "subject": [-835, -514]}, "phone": {"series": [-270, -100], "type": [-459, 12], "subject": [754, -144]}},
+    {"project": "digital.lib.hkbu.edu.hk/yinheritance", "size": "small", "order": 42, "wide": {"series": [-1162, 133], "type": [113, 585], "subject": [-906, -154]}, "phone": {"series": [408, -8], "type": [-366, -107], "subject": [691, -126]}},
+    {"project": "digital.lib.hkbu.edu.hk/solarmap", "size": "small", "order": 46, "wide": {"series": [-131, 259], "type": [-233, 529], "subject": [-649, -88]}, "phone": {"series": [-648, 82], "type": [779, 154], "subject": [-180, 150]}},
+    {"project": "digital.lib.hkbu.edu.hk/energymap", "size": "medium", "order": 8, "wide": {"series": [-208, 372], "type": [-11, 467], "subject": [-651, 83]}, "phone": {"series": [-564, 140], "type": [303, 31], "subject": [-117, 147]}},
+    {"project": "digital.lib.hkbu.edu.hk/hkwildtracks", "size": "small", "order": 37, "wide": {"series": [-1108, -221], "type": [102, 455], "subject": [-778, 163]}, "phone": {"series": [-822, 125], "type": [241, 150], "subject": [-3, 151]}},
+    {"project": "digital.lib.hkbu.edu.hk/translearn-bazaar", "size": "medium", "order": 7, "wide": {"series": [-1194, 20], "type": [863, 442], "subject": [-921, -267]}, "phone": {"series": [-414, 0], "type": [178, 147], "subject": [209, -3]}}
+  ]
+};

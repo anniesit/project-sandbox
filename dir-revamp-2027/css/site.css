@@ -1,0 +1,311 @@
+/* Shared styles for the DIR 2027 pages: components/bundle.css of the DIR 2027 Design System, without its header and footer, which are in nav-footer.css.
+   Class names follow css/site.css in the trial-design-system folder (v0.6.2) wherever one exists there. */
+:root {
+  --_layout---spacing--2xs: var(--space-2xs);
+  --_layout---spacing--xs: var(--space-xs);
+  --_layout---spacing--sm: var(--space-sm);
+  --_layout---spacing--base: var(--space-base);
+  --_layout---spacing--md: var(--space-md);
+  --_layout---spacing--lg: var(--space-lg);
+  --_layout---spacing--xl: var(--space-xl);
+  --_layout---spacing--2xl: var(--space-2xl);
+  --_layout---spacing--3xl: var(--space-3xl);
+  --_components---button--border-radius: var(--radius-sm);
+}
+body {
+  margin: 0;
+  background: var(--page-background);
+  color: var(--primary--text);
+  font-family: var(--font-primary);
+  font-size: 1.1875rem;
+  line-height: 1.5;
+  text-wrap: pretty;
+}
+h1,
+h2,
+h3,
+h4,
+p,
+ul {
+  margin: 0;
+}
+ul {
+  padding: 0;
+  list-style: none;
+}
+/* link: as in v0.6.2 site.css. No underline at rest; under the pointer the colour lightens and the underline fades in and moves up */
+a {
+  color: var(--primary--accent);
+  text-decoration-line: underline;
+  text-decoration-color: transparent;
+  text-decoration-thickness: calc(1em / 12.5);
+  text-underline-offset: 20%;
+  transition: all 0.2s ease-in-out;
+}
+a:hover {
+  color: var(--link-hover);
+  text-decoration-color: var(--link-hover-line);
+  text-underline-offset: 10%;
+}
+/* set here, not on :hover, or the underline flashes as the pointer leaves */
+.button,
+a.card,
+.nav-bar a,
+.subnav a,
+.footer-brand {
+  text-decoration-line: none;
+}
+:focus-visible {
+  outline: 3px solid var(--primary--accent-dark);
+  outline-offset: 3px;
+}
+/* heading */
+.cc-highlight {
+  display: inline;
+  background: linear-gradient(transparent 16%, var(--highlight) 16%, var(--highlight) 86%, transparent 86%);
+}
+@media (max-width: 767px) {
+  .h1 {
+    font-size: 2.25rem;
+  }
+  body,
+  .body {
+    font-size: 1.125rem;
+  }
+}
+/* page width and side padding */
+.container {
+  width: 100%;
+  max-width: var(--width-page);
+  margin-inline: auto;
+}
+.container.cc-content {
+  max-width: var(--width-content);
+}
+.section-padding {
+  box-sizing: border-box;
+  padding-inline: max(20px, 4%);
+}
+/* button */
+.button {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
+  padding: 0.75rem 1.3rem 0.6rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--primary--accent-dark);
+  color: var(--neutral--white);
+  font-family: inherit;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1;
+  cursor: pointer;
+  transition:
+    background 0.2s,
+    color 0.2s;
+}
+.button:hover {
+  background: var(--primary--accent);
+  color: var(--neutral--white);
+}
+.button.cc-outline {
+  background: var(--neutral--white);
+  color: var(--primary--accent-dark);
+  box-shadow: inset 0 0 0 0.125rem var(--primary--accent-dark);
+}
+.button.cc-outline:hover {
+  background: var(--surface-tint);
+  color: var(--primary--text);
+  box-shadow: inset 0 0 0 0.125rem var(--primary--text);
+}
+.button.cc-small {
+  padding: 0.45rem 0.825rem 0.4rem;
+  font-size: 0.875rem;
+}
+.icon-external {
+  flex: none;
+  width: 1.0625rem;
+  height: 1.0625rem;
+}
+.icon-newtab {
+  flex: none;
+  width: 0.86em;
+  height: 0.86em;
+  margin-left: 0.35em;
+  vertical-align: -0.09em;
+}
+/* tag and label */
+.tag {
+  display: inline-block;
+  padding: 0.3rem 0.5rem 0.2rem;
+  border: 0.12rem solid var(--label--teal--700);
+  border-radius: var(--radius-sm);
+  background: var(--neutral--white);
+  color: var(--label--teal--700);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1;
+}
+.tag.cc-blue {
+  border-color: var(--primary--accent-dark);
+  color: var(--primary--text);
+}
+.label {
+  display: inline-block;
+  padding: 0.15rem 0.6rem 0;
+  background: var(--highlight);
+  color: var(--primary--text);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+.label.cc-award {
+  background: var(--primary--accent-dark);
+  color: var(--neutral--white);
+}
+/* card and panel */
+.card {
+  display: flex;
+  flex-direction: column;
+  box-sizing: border-box;
+  overflow: clip;
+  border: 1px solid var(--primary--border);
+  border-radius: var(--radius-md);
+  background: var(--page-background);
+  color: var(--primary--text);
+  box-shadow: var(--shadow-card);
+}
+a.card {
+  transition:
+    transform 0.2s,
+    box-shadow 0.2s;
+}
+a.card:hover {
+  color: var(--primary--text);
+  transform: translateY(-10px);
+  box-shadow: var(--shadow-hover);
+}
+.card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 8/5;
+  object-fit: cover;
+  object-position: top;
+}
+.card-body {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: var(--space-xs);
+  padding: var(--space-base) 1.25rem 1.25rem;
+}
+.card.cc-tint {
+  background: var(--surface-tint);
+}
+.panel {
+  box-sizing: border-box;
+  padding: var(--space-md);
+  border-radius: var(--radius-md);
+  background: var(--surface-tint);
+}
+.panel.cc-outline {
+  border: 1px solid var(--border-strong);
+  background: none;
+}
+/* glass: see-through white that softens the hexagon pattern behind it. Only where nothing moves on top: see the Card README */
+.cc-glass,
+.panel.cc-glass {
+  background: var(--surface-glass);
+  -webkit-backdrop-filter: blur(2px);
+  backdrop-filter: blur(2px);
+}
+@media (prefers-reduced-transparency: reduce) {
+  .cc-glass,
+  .panel.cc-glass {
+    background: var(--page-background);
+    -webkit-backdrop-filter: none;
+    backdrop-filter: none;
+  }
+}
+.muted {
+  color: var(--text-muted);
+}
+/* links to the pages of a section */
+.subnav {
+  display: flex;
+  flex-wrap: wrap;
+}
+.subnav li {
+  display: flex;
+  align-items: center;
+}
+.subnav li:not(:last-child)::after {
+  content: "•";
+  margin: 0 1.2rem;
+  color: var(--neutral--600);
+}
+.subnav a {
+  padding: 0.5rem 0 0.2rem;
+  border-bottom: 4px solid transparent;
+  font-size: 1.2rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+.subnav a:hover {
+  border-color: var(--primary--border);
+}
+.subnav a[aria-current] {
+  border-color: var(--highlight);
+  color: var(--primary--text);
+}
+/* search */
+.search {
+  display: flex;
+  gap: var(--space-sm);
+  max-width: 54rem;
+}
+.search input {
+  flex: 1;
+  min-width: 0;
+  box-sizing: border-box;
+  height: 3.375rem;
+  padding: 0.2rem 1.6rem 0;
+  border: 1px solid var(--neutral--700);
+  border-radius: var(--radius-pill);
+  background: var(--neutral--white);
+  color: var(--primary--text);
+  font-family: inherit;
+  font-size: 1.1875rem;
+  font-weight: 500;
+}
+.search input::placeholder {
+  color: var(--text-muted);
+  opacity: 1;
+}
+.search button {
+  flex: none;
+  width: 4.75rem;
+  height: 3.375rem;
+  border: 0;
+  border-radius: var(--radius-pill);
+  background: var(--highlight);
+  color: var(--primary--text);
+  font-family: inherit;
+  font-size: 1.44rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.search button:hover {
+  background: var(--lime--300);
+}
+@media (prefers-reduced-motion: reduce) {
+  a,
+  .button,
+  a.card {
+    transition: none;
+  }
+  a.card:hover {
+    transform: none;
+  }
+}
